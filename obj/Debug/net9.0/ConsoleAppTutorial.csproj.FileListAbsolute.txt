@@ -1,0 +1,14 @@
+/Users/safouhnaili/Projects/ConsoleAppTutorial/bin/Debug/net9.0/ConsoleAppTutorial
+/Users/safouhnaili/Projects/ConsoleAppTutorial/bin/Debug/net9.0/ConsoleAppTutorial.deps.json
+/Users/safouhnaili/Projects/ConsoleAppTutorial/bin/Debug/net9.0/ConsoleAppTutorial.runtimeconfig.json
+/Users/safouhnaili/Projects/ConsoleAppTutorial/bin/Debug/net9.0/ConsoleAppTutorial.dll
+/Users/safouhnaili/Projects/ConsoleAppTutorial/bin/Debug/net9.0/ConsoleAppTutorial.pdb
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/ConsoleAppTutorial.GeneratedMSBuildEditorConfig.editorconfig
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/ConsoleAppTutorial.AssemblyInfoInputs.cache
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/ConsoleAppTutorial.AssemblyInfo.cs
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/ConsoleAppTutorial.csproj.CoreCompileInputs.cache
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/ConsoleAppTutorial.dll
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/refint/ConsoleAppTutorial.dll
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/ConsoleAppTutorial.pdb
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/ConsoleAppTutorial.genruntimeconfig.cache
+/Users/safouhnaili/Projects/ConsoleAppTutorial/obj/Debug/net9.0/ref/ConsoleAppTutorial.dll
